@@ -1,1 +1,0 @@
-# fundamentals_in_ai_ml_prachul_project
